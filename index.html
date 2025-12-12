@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alok Dubey Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <nav>
+    <h1>Alok Dubey</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hero" id="home">
+    <h2>Hi, I'm Alok Dubey</h2>
+    <p>A passionate web developer who loves creating beautiful and functional websites.</p>
+    <button class="btn" onclick="scrollToSection('projects')">View My Work</button>
+  </div>
+
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="myimage">
+    <p>
+      I'm a frontend developer skilled in HTML, CSS, JavaScript.
+      I love solving problems and building clean UI/UX designs.
+      My goal is to become a full-stack developer.
+    </p>
+   
+      <img src="me.jpg" alt="">
+    </div>
+  </section>
+
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A modern portfolio website built using HTML, CSS, JS.</p>
+      </div>
+      <div class="project-card">
+        <h3>To-Do App</h3>
+        <p>A simple interactive to-do application using JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>Weather information fetched using API + JS.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="msg" rows="5" placeholder="Your Message" required></textarea>
+      <button class="btn">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Alok Dubey | All Rights Reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
